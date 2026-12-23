@@ -4,7 +4,7 @@ Trabajo final del curso de Educación Permanente "Visualización interactiva de 
 
 **Autor:** Mathias Stefanoli
 
-- **App publicada:** COMPLETAR
+- **App publicada:** https://01a2a0b5-bba4-f66c-d07a-796bdb9d96c8.share.connect.posit.cloud/
 - **Repositorio:** https://github.com/stefanolimathias-dev/evaluacionshiny26
 
 ## Qué hace la app
