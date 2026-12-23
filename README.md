@@ -34,7 +34,7 @@ No hace falta correr `preparar_datos.R`: la base ya está en `datos/`.
 ## Datos
 
 - **Fuente:** V-Party v2, V-Dem Institute, Universidad de Gotemburgo (febrero de 2022). https://doi.org/10.23696/vpartydsv2
-- **Descarga:** 21 de diciembre de 2026, desde el paquete `vdemdata` del V-Dem Institute (https://github.com/vdeminstitute/vdemdata), que se distribuye con licencia GPL-3.
+- **Descarga:** 18 de diciembre de 2026, desde el paquete `vdemdata` del V-Dem Institute (https://github.com/vdeminstitute/vdemdata), que se distribuye con licencia GPL-3.
 - **Transformaciones:** se seleccionaron 18 países, las elecciones desde 1970 y 30 de las 384 columnas. No se modificó ningún valor.
 - **Datos personales:** no contiene. La unidad de análisis es el partido y no se identifica a los expertos que hicieron las evaluaciones.
 
